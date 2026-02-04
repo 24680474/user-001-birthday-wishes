@@ -1,0 +1,176 @@
+ 生日健康祝福
+    
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #fff9c4, #ffccbc);
+            min-height: 100vh;
+            padding: 20px;
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            color: #333;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #d84315;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 40px 30px;
+            margin: 20px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .card::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 70%);
+            transform: rotate(30deg);
+        }
+        .blessing {
+            font-size: 24px;
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .health-tip {
+            background: #fffde7;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 25px 0;
+            border-left: 4px solid #fbc02d;
+        }
+        .tip-title {
+            font-weight: bold;
+            color: #f57f17;
+            margin-bottom: 10px;
+            display: block;
+        }
+        .controls {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .btn {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .btn-primary {
+            background-color: #ff8a65;
+            color: white;
+        }
+        .btn-secondary {
+            background-color: #4caf50;
+            color: white;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background-color: #f44336;
+            border-radius: 50%;
+            animation: confetti-fall 5s ease-in-out forwards;
+        }
+        @keyframes confetti-fall {
+            0% {
+                transform: translateY(-100px) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+        .music-icon {
+            font-size: 20px;
+            margin-right: 8px;
+        }
+    
+
+    
+        
+            🎂 生日快乐 & 健康常伴 🎂
+        
+        
+        
+            祝您生日快乐，身体健康，笑口常开！
+        
+        
+        
+            🌿 今日健康小贴士：
+            今天宜大笑，忌生气，多吃水果蔬菜哦~
+        
+        
+        
+            
+                换一句祝福
+            
+            
+                分享给寿星
+            
+        
+    
+
+    
+        document.addEventListener('DOMContentLoaded', function() {
+            const blessings = [
+                "新的一岁，愿您无病无灾，平安喜乐，福寿安康！",
+                "祝您生日快乐！愿健康和快乐永远伴随着您，生活充满阳光。",
+                "愿您岁岁常欢愉，年年皆胜意，身体倍儿棒，吃嘛嘛香！",
+                "生日快乐！愿时光温柔以待，愿您拥有强健的体魄和美好的心情。",
+                "祝您生日健康如意，烦恼远离，幸福常伴，笑口常开！"
+            ];
+            
+            const tips = [
+                "今日养生建议：早睡早起，保持好心情。",
+                "今日宜：吃蛋糕（适量）；忌：熬夜。",
+                "记得多喝水，保持运动，健康是最大的财富！",
+                "生日当天宜：接受祝福；忌：过度思虑。"
+            ];
+            
+            const blessingText = document.getElementById('blessingText');
+            const healthTip = document.getElementById('healthTip');
+            const changeBtn = document.getElementById('changeBtn');
+            const shareBtn = document.getElementById('shareBtn');
+            
+            changeBtn.addEventListener('click', function() {
+                const randomBless = blessings[Math.floor(Math.random() * blessings.length)];
+                const randomTip = tips[Math.floor(Math.random() * tips.length)];
+                
+                blessingText.textContent = randomBless;
+                healthTip.textConten
